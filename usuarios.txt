@@ -1,0 +1,10 @@
+user01,pass123,Carlos Gómez
+user02,qwerty,Ana Martínez
+user03,abc987,José Herrera
+user04,ventas22,Lucía Castro
+user05,clave55,María Pérez
+user06,vend2025,Juan Torres
+user07,login77,Sofía Sánchez
+user08,ventas01,Luis Rodríguez
+user09,pass888,Daniela Flores
+user10,qaz321,Pedro Morales
